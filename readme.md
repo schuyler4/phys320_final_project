@@ -8,7 +8,7 @@ This simulation is using a standard virtual ground op amp model. This means we a
 modeling the op amp as having infinite gain. The consequence of this is the transient step responses 
 , with complex impedances included not just pure resistance, 
 look quite different from what we would expect using an op amp model in LTspice, and they generally don't
-match what you would really expect. We can use a voltage controlled voltage source to model the equivalent 
+match what you would really expect of a real life circuit. We can use a voltage controlled voltage source to model the equivalent 
 of this in LTspice to verify the python code though. 
 
 Really the op amp needs a finite gain response that falls off with frequency. I started implementing a single
