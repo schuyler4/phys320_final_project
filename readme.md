@@ -5,9 +5,8 @@ for each possible circuit. Each impedance can be R, L, or C, and we try every po
 non-duplicate combination. Some different impedance combinations produce the same transfer function.
 
 This simulation is using a standard virtual ground op amp model. This means we are actually
-modeling the op amp as having infinite gain. The consequence of this is the transient step responses 
-, with complex impedances included not just pure resistance, 
-look quite different from what we would expect using an op amp model in LTspice, and they generally don't
+modeling the op amp as having infinite gain. The consequence of this is the transient step responses, with complex impedances included not just pure resistance, 
+look quite different from what we would expect using an op amp model in LTspice. They generally don't
 match what you would really expect of a real life circuit. We can use a voltage controlled voltage source to model the equivalent 
 of this in LTspice to verify the python code though. 
 
@@ -16,7 +15,7 @@ pole op amp response which is closer to LTspice op amp model. However, I quickly
 where the math could not be solved symbolically as you run into factoring issues, and I didn't want 
 try to redo this type of this with a numerical solution.  
 
-Here we see the most basic case where the gain is -8.
+Here we see the most basic case where the gain is -8, purely resistive like the origin problem.
 
 ![0 step response](./0_step_response.png)
 
