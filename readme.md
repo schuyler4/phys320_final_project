@@ -2,7 +2,8 @@
 Here we are looping through a bunch of possible 5 impedance T circuits in the 
 feedback loop of an op amp and finding the step response and frequency response
 for each possible circuit. Each impedance can be R, L, or C, and we try every possible
-non-duplicate combination. Some different impedance combinations produce the same transfer function.
+non-duplicate combination. All components are set to a value of 1 ohm, henry, or farad. 
+Some different impedance combinations produce the same transfer function.
 
 ![t circuit](./t-circuit.png)
 
