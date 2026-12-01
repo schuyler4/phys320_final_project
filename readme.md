@@ -18,7 +18,7 @@ pole op amp response which is closer to LTspice op amp model. However, I quickly
 where the math could not be solved symbolically as you run into factoring issues, and I didn't want 
 try to redo it with a numerical solution.  
 
-Here we see the most basic case where the gain is -8, purely resistive like the origin problem.
+Here we see the most basic case where the gain is -8, purely resistive like the original problem.
 
 ![0 step response](./0_step_response.png)
 
@@ -26,7 +26,7 @@ Here we see the most basic case where the gain is -8, purely resistive like the 
 
 These are obviously correct. 
 
-Here we see index #152 where the step response and frequency response.
+Here we see index #152 step response and frequency response.
 
 ![152 step response](./152_step_response.png)
 
