@@ -51,7 +51,7 @@ The nearby 154 also matches quite well.
 
 ![154 frequency response lt](./154_frequency_response_lt.png)
 
-Obviously, these things are much closer to a math equation then a real circuit at this point. No rails.
+Obviously, these things are closer to a math equation than a real circuit at this point. No rails.
 Infinite gain op amp that I already mentioned. Also, interestingly, only some of them matched LTspice 
 even through I'm pretty sure the symbolic model is correct. Some of them produced ringing that was not
 present in the symbolic Python model. This ringing seems to be a result of LTspice's numerical solutions.
