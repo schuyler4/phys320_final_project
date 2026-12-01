@@ -4,6 +4,8 @@ feedback loop of an op amp and finding the step response and frequency response
 for each possible circuit. Each impedance can be R, L, or C, and we try every possible
 non-duplicate combination. Some different impedance combinations produce the same transfer function.
 
+![t circuit](./t-circuit.png)
+
 This simulation is using a standard virtual ground op amp model. This means we are actually
 modeling the op amp as having infinite gain. The consequence of this is the transient step responses, with complex impedances included not just pure resistance, 
 look quite different from what we would expect using an op amp model in LTspice. They generally don't
@@ -13,7 +15,7 @@ of this in LTspice to verify the python code though.
 Really the op amp needs a finite gain response that falls off with frequency. I started implementing a single
 pole op amp response which is closer to LTspice op amp model. However, I quickly started running into problems 
 where the math could not be solved symbolically as you run into factoring issues, and I didn't want 
-try to redo this type of this with a numerical solution.  
+try to redo it with a numerical solution.  
 
 Here we see the most basic case where the gain is -8, purely resistive like the origin problem.
 
@@ -50,7 +52,7 @@ The nearby 154 also matches quite well.
 ![154 frequency response lt](./154_frequency_response_lt.png)
 
 Obviously, these things are much closer to a math equation then a real circuit at this point. No rails.
-Infinite gain op amp that I already mentioned. Also, interestingly, only some of them did not match LTspice 
+Infinite gain op amp that I already mentioned. Also, interestingly, only some of them matched LTspice 
 even through I'm pretty sure the symbolic model is correct. Some of them produced ringing that was not
 present in the symbolic Python model. This ringing seems to be a result of LTspice's numerical solutions.
 As changing parameters like the time step had a drastic effect on the ringing waveform.  
